@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="back-btn">⬅ Volver</a>
+            <h2 class="cart-title">Tu Carrito</h2>
+        </div>
+    </header>
+
+    <section class="cart-section">
+        <div class="container cart-layout">
+
+            <div class="cart-items" id="cartItems">
+                <!-- Productos dinámicos -->
+            </div>
+
+            <div class="cart-actions">
+                <a href="index.html" class="add-more">
+                    + Agregar más productos
+                </a>
+
+                <button class="btn-primary continue-btn">
+                    🛒 Continuar
+                </button>
+
+                <div class="coupon-section">
+                    <p>¿Tienes un cupón de descuento?</p>
+                    <input type="text" placeholder="Ingresar código">
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <h3>Resumen</h3>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0</span>
+                </div>
+
+                <div class="summary-line total">
+                    <span>Total</span>
+                    <span id="total">$0</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="js/carrito.js"></script>
+</body>
+</html>

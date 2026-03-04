@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout - Freddy's Burgers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="checkout-page">
+
+    <div class="container">
+
+        <a href="carrito.html" class="back-btn">⬅ Volver al carrito</a>
+
+        <h2 class="checkout-title">Datos de Entrega</h2>
+
+        <!-- RESUMEN DEL PEDIDO -->
+        <div class="checkout-summary" id="checkoutSummary">
+            <!-- Se completa con JS -->
+        </div>
+
+        <form id="checkoutForm" class="checkout-form">
+
+            <!-- Nombre -->
+            <div class="form-group">
+                <label>Nombre</label>
+                <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+            </div>
+
+            <!-- Forma de Envío -->
+            <div class="form-group">
+                <label>Forma de Envío</label>
+
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="envio" value="retiro" required>
+                        Retiro en el local (Gratis)
+                    </label>
+
+                    <label>
+                        <input type="radio" name="envio" value="1km">
+                        Envío 0km - 1km (+ $2000)
+                    </label>
+
+                    <label>
+                        <input type="radio" name="envio" value="3km">
+                        Envío 2km - 3km (+ $2500)
+                    </label>
+
+                    <label>
+                        <input type="radio" name="envio" value="4km">
+                        Envío 3km - 4km (+ $3500)
+                    </label>
+
+                    <label>
+                        <input type="radio" name="envio" value="6km">
+                        Envío 5km - 6km (+ $4500)
+                    </label>
+                </div>
+            </div>
+
+            <!-- Dirección -->
+            <div class="form-group">
+                <label>Dirección (entre calles si es delivery)</label>
+                <input type="text" id="direccion" placeholder="Ej: Av. Freyre 1234 entre San Martín y Moreno">
+            </div>
+
+            <!-- Teléfono -->
+            <div class="form-group">
+                <label>Teléfono / WhatsApp</label>
+                <input type="tel" id="telefono" placeholder="Tu número de contacto" required>
+            </div>
+
+            <!-- Medio de Pago -->
+            <div class="form-group">
+                <label>Medio de Pago</label>
+
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="pago" value="efectivo" required>
+                        Efectivo
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pago" value="transferencia">
+                        Transferencia
+                    </label>
+                </div>
+            </div>
+
+            <!-- Observaciones -->
+            <div class="form-group">
+                <label>Observaciones</label>
+                <textarea id="observaciones" placeholder="Alguna indicación extra..."></textarea>
+            </div>
+
+            <!-- Total Final -->
+            <div class="checkout-total">
+                <p>Subtotal: <span id="checkoutSubtotal">$0</span></p>
+                <p>Envío: <span id="checkoutEnvio">$0</span></p>
+                <h3>Total: <span id="checkoutTotal">$0</span></h3>
+            </div>
+
+            <button type="submit" class="confirm-btn">
+                Confirmar Pedido
+            </button>
+
+        </form>
+
+        <!-- MAPA ZONA DE REPARTO -->
+        <div class="map-section">
+            <h3>Zona de reparto</h3>
+
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3397.600...REEMPLAZAR..."
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+
+    <div id="pedidoNotificacion" class="pedido-notificacion hidden">
+        <div class="notificacion-contenido">
+            <h3>✅ Pedido recibido</h3>
+            <p id="numeroPedido"></p>
+            <p>📱 Nos comunicaremos al WhatsApp indicado</p>
+            <p>⏳ Tiempo estimado: 30–45 min</p>
+        </div>
+    </div>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>

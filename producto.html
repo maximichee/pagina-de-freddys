@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle Producto</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <a href="index.html" class="back-btn">← Volver</a>
+
+    <section class="product-detail">
+        <div class="container product-layout">
+
+            <div class="product-gallery">
+                <img id="mainImage" class="main-image">
+                <div id="thumbnails" class="thumbnails"></div>
+            </div>
+
+            <div class="product-info">
+                <h1 id="productName"></h1>
+                <p id="productDescription" class="product-description"></p>
+
+                <div id="productOptions" class="product-options"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="bottom-bar">
+        <button class="btn-primary add-cart">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/producto-detalle.js"></script>
+</body>
+</html>

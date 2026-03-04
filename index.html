@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freddy's Burger</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <!-- BOTÓN HAMBURGUESA -->
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <!-- LOGO CENTRADO -->
+            <img src="img/logo1.png" alt="Freddy's Logo" class="logo">
+
+            <!-- BOTÓN PEDIR -->
+            <a href="carrito.html" class="btn-primary">Pedir Ahora</a>
+
+        </div>
+    </header>
+
+    <!-- FONDO OSCURO -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- MENÚ LATERAL -->
+    <div class="side-menu" id="sideMenu">
+
+        <div class="menu-header">
+            <img src="img/logo1.png" class="menu-logo">
+        </div>
+
+        <nav class="menu-links">
+            <a href="#">Inicio</a>
+            <a href="#">Menú</a>
+            <a href="#">Promociones</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="slider">
+            <div class="slide active">
+            <img src="img/logo-slide.png">
+            <div class="overlay">
+                <a href="#menu" class="btn-primary">Ver Menú</a>
+            </div>
+            </div>
+
+            <div class="slide dark-slide">
+                <img src="img/burger 1.png">
+                <div class="overlay">
+                    <h1>Burgers artesanales reales</h1>
+                    <a href="carrito.html" class="btn-primary">Ordenar ahora</a>
+                </div>
+            </div>
+
+            <div class="slide dark-slide">
+                <img src="img/burger 2.png">
+                <div class="overlay">
+                    <h1>Sabor intenso en cada mordida</h1>
+                    <a href="#menu" class="btn-primary">Ver Menú</a>
+                </div>
+            </div>
+
+            <div class="slide dark-slide">
+                <img src="img/burger 3.png">
+                <div class="overlay">
+                    <h1>Ingredientes frescos todos los días</h1>
+                    <a href="carrito.html" class="btn-primary">Pedí ahora</a>
+                </div>
+            </div>
+
+            <div class="slide dark-slide">
+                <img src="img/burger 4.png">
+                <div class="overlay">
+                    <h1>La experiencia burger definitiva</h1>
+                    <a href="carrito.html" class="btn-primary">Ordenar ya</a>
+                </div>
+            </div>
+
+        <div class="dots"></div>
+        </div> <!-- cerrar slider -->
+    </section>
+
+    <section class="order-info" id="menu">
+
+        <div class="container">
+
+            <!-- BOTÓN CUPÓN -->
+            <div class="coupon">
+            HOY CUPÓN, PEDÍ EL TUYO!!
+            </div>
+
+            <!-- HORARIOS -->
+            <div class="hours">
+            ⏰ De martes a domingo de 19:30hs a 23:30hs
+            </div>
+
+            <!-- BUSCADOR -->
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Buscar hamburguesas, combos...">
+            </div>
+
+            <!-- CATEGORÍAS -->
+            <div class="categories-wrapper">
+                <button class="cat-arrow left">‹</button>
+
+                <div class="categories" id="categories">
+                    <!-- botones acá -->
+                    <a href="#palta" class="category-link">La palta de Freddys</a>
+                    <a href="#super-promo" class="category-link">SÚPER PROMO</a>
+                    <a href="#muzzarella" class="category-link">OPCION MUZZARELLA</a>
+                    <a href="#burger-especial" class="category-link">BURGER ESPECIAL</a>
+                    <a href="#promos" class="category-link">Promos</a>
+                    <a href="#kids" class="category-link">BURGER KIDS</a>
+                    <a href="#burgers" class="category-link">Burger</a>
+                    <a href="#papas" class="category-link">Papas</a>
+                    <a href="#salsas" class="category-link">DIP DE SALSA</a>
+                    <a href="#bebidas" class="category-link">Bebidas</a>
+                </div>
+
+                <button class="cat-arrow right">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MENU COMPLETO ================= -->
+    <section class="menu-section">
+        <div class="container">
+
+        <!-- ================= LA PALTA DE FREDDYS ================= -->
+        <section class="menu-category" id="palta">
+            <div class="container">
+                <h2 class="section-title">La Palta de Fredys</h2>
+                <div class="menu-grid">
+
+                <a href="producto.html?id=cebolla-crispy" class="menu-card">
+                    <img src="img/la-palta/crispy" alt="CEBOLLA CRISPY">
+                    <div class="menu-info">
+                    <h3>CEBOLLA CRISPY</h3>
+                    <p class="description">CEBOLLA CRISPY</p>
+                    <span class="price">$7.000</span>
+                    </div>
+                </a>
+
+                <div class="menu-card">
+                    <img src="img/la-palta/repo.png" alt="LECHUGA REPOLLADA">
+                    <div class="menu-info">
+                    <h3>LECHUGA REPOLLADA</h3>
+                    <span class="price">$7.000</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SUPER PROMO ================= -->
+        <section class="menu-category" id="super-promo">
+            <div class="container">
+                <h2 class="section-title">Super Promo</h2>
+                <div class="menu-grid">
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>TRIPLE CARNE CL (con papas)</h3>
+                    <p class="description">Pan de papa, carne, cheddar, bacon, salsa cuarto de libra</p>
+                    <span class="price">$9.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>TRIPLE CARNE ST (con papas)</h3>
+                    <p class="description">Pan de papa, carne, cheddar, bacon, salsa tasty</p>
+                    <span class="price">$9.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>Burger doble CL (con papas)</h3>
+                    <p class="description">Pan de papa, carne, cheddar, bacon, salsa cuarto de libra</p>
+                    <span class="price">$8.000</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= OPCION MUZZARELLA ================= -->
+        <section class="menu-category" id="muzzarella">
+            <div class="container">
+                <h2 class="section-title">OPCION MUZZARELLA</h2>
+                <div class="menu-grid">
+
+                <div class="menu-card">
+                    <img src="img/fredys-muzz.jpg" alt="fredys MUZZ">
+                    <div class="menu-info">
+                    <h3>fredys (MUZZ)</h3>
+                    <p class="description">Pan de papa, Carne, doble muzzarella, bacon, champiñon, cebolla caramelizada, queso roquefort, salsa FDB</p>
+                    <span class="price">$11.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/crispy-muzz.jpg" alt="crispy MUZZ">
+                    <div class="menu-info">
+                    <h3>crispy (MUZZ)</h3>
+                    <p class="description">Pan de papa, carne, doble queso muzzarella, bacon, cebolla crispy, salsa cuarto de libra</p>
+                    <span class="price">$9.900</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/big-muzz.jpg" alt="BIG MUZZ">
+                    <div class="menu-info">
+                    <h3>BIG (MUZZ)</h3>
+                    <p class="description">Pan de papa, carne, doble queso muzzarella, bacon, cebolla caramelizada, morrones asados, huevo frito, salsa alioli</p>
+                    <span class="price">$9.500</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/green-muzz.jpg" alt="green MUZZ">
+                    <div class="menu-info">
+                    <h3>green (MUZZ)</h3>
+                    <p class="description">Pan de papa, carne, doble queso muzzarella, bacon, salsa de rúcula, cebolla crispy, bacon, cebolla morada</p>
+                    <span class="price">$10.000</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= BURGER ESPECIAL ================= -->
+        <section class="menu-category" id="burger-especial">
+            <div class="container">
+                <h2 class="section-title">BURGER ESPECIAL</h2>
+                <div class="menu-grid">
+
+                <div class="menu-card">
+                    <img src="img/hallfredys.jpg" alt="Hallfredys">
+                    <div class="menu-info">
+                    <h3>Hallfredys</h3>
+                    <p class="description">Salsa misteriosa, cheddar, bacon, lechuga repollada, pepinos, cebolla crispy</p>
+                    <span class="price">$9.500</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/burger-eleccion.jpg" alt="Burger a elección">
+                    <div class="menu-info">
+                    <h3>Burger a elección</h3>
+                    <p class="description">Cheddar y bacón garantizado, el resto lo elegís vos</p>
+                    <span class="price">$7.800</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= PROMOS ================= -->
+        <section class="menu-category" id="promos">
+            <div class="container">
+                <h2 class="section-title">Promos</h2>
+                <div class="menu-grid">
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>2 Bacon Cheeseburger dobles</h3>
+                    <p class="description">🍟 Con papas!</p>
+                    <span class="price">$18.000 — 10% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>2 Crispy Burger triples</h3>
+                    <p class="description">🍟 Con papas!</p>
+                    <span class="price">$20.500 — 8% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>2 Crispy Burger dobles</h3>
+                    <p class="description">🍟 Con las papitas más ricas!</p>
+                    <span class="price">$18.000 — 11% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>2 Onion Burger Dobles</h3>
+                    <p class="description">🍟 Con papas!</p>
+                    <span class="price">$18.000 — 11% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>2 Fredys Burger Dobles</h3>
+                    <span class="price">$21.000 — 8% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>2 Fredys Dobles + Porcion Papas C/Cheddar y Bacon</h3>
+                    <span class="price">$26.000 — 14% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>1 Burger Doble Súper Muzza</h3>
+                    <p class="description">Pan de papa, doble carne, doble muzzarella, crispy y salsa alioli</p>
+                    <span class="price">$9.500 — 24% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>2 Big Fredy Dobles</h3>
+                    <span class="price">$18.700 — 6% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>3 Best Burger Doble</h3>
+                    <span class="price">$27.600 — 10% OFF</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/promo.png" alt="">
+                    <div class="menu-info">
+                    <h3>3 Big Fredys Dobles</h3>
+                    <span class="price">$26.700 — 10% OFF</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= BURGER KIDS ================= -->
+        <section class="menu-category" id="kids">
+            <div class="container">
+                <h2 class="section-title">Burger Kids</h2>
+                <div class="menu-grid">
+
+                <div class="menu-card">
+                    <img src="img/kids1.jpg" alt="">
+                    <div class="menu-info">
+                    <h3>KIDS 1</h3>
+                    <p class="description">Pan / carne / cheddar / papas</p>
+                    <span class="price">$7.800</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/kids2.jpg" alt="">
+                    <div class="menu-info">
+                    <h3>KIDS 2</h3>
+                    <p class="description">Pan / carne / cheddar / huevo / papas</p>
+                    <span class="price">$8.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/kids3.jpg" alt="">
+                    <div class="menu-info">
+                    <h3>KIDS 3</h3>
+                    <p class="description">Pan de papa, carne, queso muzzarella. Sale con papas</p>
+                    <span class="price">$7.500</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= BURGERS ================= -->
+        <section class="menu-category" id="burgers">
+            <div class="container">
+                <h2 class="section-title">Burgers</h2>
+                <div class="menu-grid">
+
+                <div class="menu-card">
+                    <img src="img/b/b1.1.png" alt="Bacon Cheeseburger">
+                    <div class="menu-info">
+                    <h3>Bacon Cheeseburger</h3>
+                    <p class="description">Pan de papa, 110gr carne, doble cheddar, bacon, salsa tasty</p>
+                    <span class="price">$8.100</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b2.1.png" alt="Mushroom Burger">
+                    <div class="menu-info">
+                    <h3>Mushroom Burger</h3>
+                    <p class="description">Pan de papa, 110gr carne, cheddar, bacon, champiñon, cebolla crispy, salsa tasty</p>
+                    <span class="price">$8.400</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b3.1.png" alt="Fredy’s Burger">
+                    <div class="menu-info">
+                    <h3>Fredy’s Burger</h3>
+                    <p class="description">Pan de papa, 110gr carne, cheddar, bacon, champiñon, cebolla caramelizada, queso roquefort, salsa fdb</p>
+                    <span class="price">$8.900</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b4.1.png" alt="Demente Burger">
+                    <div class="menu-info">
+                    <h3>Demente Burger</h3>
+                    <p class="description">Pan de papa, 110gr carne, cheddar, bacon, huevo frito, cebolla caramelizada, morrones asados, pepino, salsa tasty</p>
+                    <span class="price">$8.500</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b5.png" alt="Onion Burger">
+                    <div class="menu-info">
+                    <h3>Onion Burger</h3>
+                    <p class="description">Pan de papa, 110gr carne, cheddar, panceta, mucha cebolla caramelizada, salsa cuarto de libra</p>
+                    <span class="price">$8.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b6.png" alt="Crispy Burger">
+                    <div class="menu-info">
+                    <h3>Crispy Burger</h3>
+                    <p class="description">Pan de papa, 110gr carne, cheddar, bacon, cebolla crispy, salsa cuarto de libra</p>
+                    <span class="price">$8.100</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b7.png" alt="Best Burger">
+                    <div class="menu-info">
+                    <h3>Best Burger</h3>
+                    <p class="description">Pan de papa, 110gr carne, cheddar, bacon, huevo frito, cebolla caramelizada, salsa fdb</p>
+                    <span class="price">$8.300</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b8.png" alt="Big Fredy">
+                    <div class="menu-info">
+                    <h3>Big Fredy</h3>
+                    <p class="description">Pan de papa, 110gr carne, cheddar, bacon, cebolla caramelizada, morrones asados, huevo frito, salsa alioli</p>
+                    <span class="price">$8.500</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b9.png" alt="Green Burger">
+                    <div class="menu-info">
+                    <h3>Green Burger</h3>
+                    <p class="description">Cheddar, salsa de rúcula, crispy, bacon, cebolla morada</p>
+                    <span class="price">$8.200</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b10.png" alt="THEFRESH Burger">
+                    <div class="menu-info">
+                    <h3>THEFRESH Burger</h3>
+                    <p class="description">Doble carne, cheddar, bacon, lechuga repollada, cebolla picada, salsa Sweetfred</p>
+                    <span class="price">$8.300</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/b/b11.png" alt="Burger Provolone">
+                    <div class="menu-info">
+                    <h3>Burger Provolone</h3>
+                    <p class="description">Doble queso provolone, salsa alioli, cebolla caramelizada, morrones asados</p>
+                    <span class="price">$8.600</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= PAPAS ================= -->
+        <section class="menu-category" id="papas">
+            <div class="container">
+                <h2 class="section-title">Papas</h2>
+                <div class="menu-grid">
+
+                <div class="menu-card">
+                    <img src="img/papas/papas 3.png" alt="Papas">
+                    <div class="menu-info">
+                    <h3>Papas</h3>
+                    <span class="price">$6.500</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/papas/papas 2.png" alt="Papas con Cheddar">
+                    <div class="menu-info">
+                    <h3>Papas con Cheddar</h3>
+                    <span class="price">$7.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="img/papas/papas 1.png" alt="Papas con Cheddar y Bacon">
+                    <div class="menu-info">
+                    <h3>Papas con Cheddar y Bacon</h3>
+                    <span class="price">$7.500</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DIP DE SALSA (COMPACTO) ================= -->
+        <section class="menu-category" id="salsas">
+            <div class="container">
+                <h2 class="section-title">Dip de Salsa</h2>
+                <div class="menu-grid small-grid">
+
+                <div class="menu-card small-card">
+                    <img src="img/salsa/salsa.png" alt="Salsa de Rúcula">
+                    <div class="menu-info">
+                    <h3>Salsa de Rúcula</h3>
+                    <span class="price">$1.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/salsa/image (6).png" alt="Salsa FDB">
+                    <div class="menu-info">
+                    <h3>Salsa FDB</h3>
+                    <span class="price">$1.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/salsa/image (1).png" alt="Salsa Tasty">
+                    <div class="menu-info">
+                    <h3>Salsa Tasty</h3>
+                    <span class="price">$1.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/salsa/image (2).png" alt="Salsa SweetFred">
+                    <div class="menu-info">
+                    <h3>Salsa SweetFred</h3>
+                    <span class="price">$1.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/salsa/image (3).png" alt="Salsa Cuarto de Libra">
+                    <div class="menu-info">
+                    <h3>Salsa Cuarto de Libra</h3>
+                    <span class="price">$1.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/salsa/image (4).png" alt="Salsa Alioli">
+                    <div class="menu-info">
+                    <h3>Salsa Alioli</h3>
+                    <span class="price">$1.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/salsa/image (5).png" alt="Dip de Cheddar">
+                    <div class="menu-info">
+                    <h3>Dip de Cheddar</h3>
+                    <span class="price">$1.200</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= BEBIDAS (COMPACTO) ================= -->
+        <section class="menu-category" id="bebidas">
+            <div class="container">
+                <h2 class="section-title">Bebidas</h2>
+                <div class="menu-grid small-grid">
+
+                <div class="menu-card small-card">
+                    <img src="img/bebidas/image (3).png" alt="Lata Coca Cola">
+                    <div class="menu-info">
+                    <h3>Lata Coca Cola</h3>
+                    <span class="price">$1.800</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/bebidas/image (4).png" alt="Lata Sprite">
+                    <div class="menu-info">
+                    <h3>Lata Sprite</h3>
+                    <span class="price">$1.800</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/bebidas/image (5).png" alt="Lata Fanta">
+                    <div class="menu-info">
+                    <h3>Lata Fanta</h3>
+                    <span class="price">$1.800</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/bebidas/image (6).png" alt="Coca Cola 1.5L">
+                    <div class="menu-info">
+                    <h3>Coca Cola 1.5L</h3>
+                    <span class="price">$3.200</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/bebidas/image (7).png" alt="Sprite 1.5L">
+                    <div class="menu-info">
+                    <h3>Sprite 1.5L</h3>
+                    <span class="price">$3.200</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/bebidas/image (8).png" alt="Fanta 1.5L">
+                    <div class="menu-info">
+                    <h3>Fanta 1.5L</h3>
+                    <span class="price">$3.200</span>
+                    </div>
+                </div>
+
+                <div class="menu-card small-card">
+                    <img src="img/bebidas/image (9).png" alt="Coca Vidrio 1.25L">
+                    <div class="menu-info">
+                    <h3>Coca Vidrio 1.25L</h3>
+                    <span class="price">$3.000</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Freddy's Burger - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
